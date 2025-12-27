@@ -1,0 +1,150 @@
+/* ================================
+   THEME: MODERN SLATE LIBRARY
+   ================================ */
+
+:root {
+  --bg-main: linear-gradient(135deg, #eef2f7, #e3e8f0);
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(0, 0, 0, 0.08);
+  --accent: #4f46e5;
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+}
+
+/* Global */
+body.theme-dark {
+  background: var(--bg-main);
+  min-height: 100vh;
+  color: var(--text-main);
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* Header */
+.header-dark {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.header-dark h1 {
+  color: #111827;
+}
+
+.header-dark .text-muted {
+  color: var(--text-muted) !important;
+}
+
+/* Toolbar */
+.toolbar-controls .form-control,
+.toolbar-controls .form-select {
+  background-color: #ffffff;
+  color: var(--text-main);
+  border: 1px solid var(--glass-border);
+}
+
+.toolbar-controls .form-control::placeholder {
+  color: var(--text-muted);
+}
+
+.input-group-text {
+  background: #f3f4f6;
+  color: var(--text-muted);
+  border: 1px solid var(--glass-border);
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  border: none;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.05);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  border: none;
+}
+
+.btn-outline-secondary {
+  border-color: var(--glass-border);
+  color: var(--text-main);
+}
+
+.btn-outline-secondary:hover {
+  background-color: #f3f4f6;
+}
+
+/* Cards */
+.card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid var(--glass-border);
+  color: var(--text-main);
+}
+
+.card h2,
+.card h5 {
+  color: #111827;
+}
+
+.card .form-text {
+  color: var(--text-muted);
+}
+
+/* Forms */
+.form-label {
+  color: var(--text-muted);
+}
+
+.form-control {
+  background-color: #ffffff;
+  border: 1px solid var(--glass-border);
+  color: var(--text-main);
+}
+
+.form-control:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.15rem rgba(79, 70, 229, 0.25);
+}
+
+/* Empty State */
+#emptyState {
+  background: rgba(99, 102, 241, 0.1);
+  color: var(--text-main);
+  border: 1px dashed var(--accent);
+}
+
+/* Book Grid Cards (Injected by JS) */
+#bookGrid .card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#bookGrid .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Footer */
+.footer-soft {
+  background: rgba(255, 255, 255, 0.85);
+  border-top: 1px solid var(--glass-border);
+  color: var(--text-muted);
+}
+
+/* Responsive Polishing */
+@media (max-width: 576px) {
+  header h1 {
+    font-size: 1.1rem;
+  }
+
+  .toolbar-controls {
+    width: 100%;
+  }
+}
